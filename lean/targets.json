@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "5c485a1f95acba3da3a8095469b324c5d1d0bffc695b9698ebe8ab7fa415c26e",
-      "source": {
-        "revision": "a13e454aff4b27c898898c56eef33ea282e6452f",
-        "path": "README.md",
-        "sha256": "b8d94ddf69eaa860240765b872d74d2d457f50749910802c0676923f352464c5",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 14, Proposition 4.5",
-        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "For all large $d$ there is a nonempty family $A$ of partitions into singletons, edges and squares, each with at most $C n\\rho$ singletons of each parity, and $\\log|A|\\ge a-Kn\\rho\\log d$ for absolute positive $C,K$.",
@@ -37,7 +23,45 @@
           "title": "单点稀少的大划分族",
           "value": "将这类划分分层叠放可推出下界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Singletons are counted separately by parity.",
+        "correspondence": {
+          "conclusion": "For all large $d$ there is a nonempty family $A$ of partitions into singletons, edges and squares, each with at most $C n\\rho$ singletons of each parity, and $\\log|A|\\ge a-Kn\\rho\\log d$ for absolute positive $C,K$.",
+          "correspondence": "The event bounds each parity class of singleton vertices separately and takes the logarithm of the family size.",
+          "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. Parity means parity of the coordinate sum. $\\rho=(\\log d/d)^{1/3}$.",
+          "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. Parity means parity of the coordinate sum. $\\rho=(\\log d/d)^{1/3}$.",
+          "reviewer": "site-review-JbYdMChP1nuv-FszcPGUXdAAssNAJFEiX3BdGMNUu5I",
+          "scope": "p. 14, Proposition 4.5",
+          "source_statement": "Proposition 4.5 . There exist absolute constants C_{1},C_{2}>0 such that, for all sufficiently large d , there is a family \\mathcal{A}_{d}\\subseteq\\mathcal{P}_{\\{0,1,2\\}}(d) in which every partition has at most C_{1}n\\rho_{d} singleton vertices of each parity and \\log|\\mathcal{A}_{d}|\\geq n(\\log d-1+\\gamma)-C_{2}n\\rho_{d}\\log d. (4.7)"
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. Parity means parity of the coordinate sum. $\\rho=(\\log d/d)^{1/3}$.",
+        "evidence": {
+          "audit_sha256": "a62d3941ff48fab68841b9c7cc90fd007b59ef2d534a04878a74f6496b96ef76",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7185bd1f275a310f40411fd3a340ff1d5c985da5e57e7107aaa7ec4d8a69d87c"
+        },
+        "nonvacuity": "Parallel edge partitions contain no singletons.",
+        "preparer": "site-publication-a13e454aff4b27c898898c56eef33ea282e6452f",
+        "reviewer": "site-review-JbYdMChP1nuv-FszcPGUXdAAssNAJFEiX3BdGMNUu5I",
+        "source_sha256": "b8d94ddf69eaa860240765b872d74d2d457f50749910802c0676923f352464c5",
+        "target_digest": "5c485a1f95acba3da3a8095469b324c5d1d0bffc695b9698ebe8ab7fa415c26e"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 14, Proposition 4.5",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+        "revision": "a13e454aff4b27c898898c56eef33ea282e6452f",
+        "sha256": "b8d94ddf69eaa860240765b872d74d2d457f50749910802c0676923f352464c5"
+      },
+      "state": "ready",
+      "target_digest": "5c485a1f95acba3da3a8095469b324c5d1d0bffc695b9698ebe8ab7fa415c26e"
     }
   }
 }
