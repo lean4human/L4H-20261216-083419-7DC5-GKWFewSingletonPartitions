@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DC5-GKWFewSingletonPartitions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5c485a1f95acba3da3a8095469b324c5d1d0bffc695b9698ebe8ab7fa415c26e",
+      "source": {
+        "revision": "a13e454aff4b27c898898c56eef33ea282e6452f",
+        "path": "README.md",
+        "sha256": "b8d94ddf69eaa860240765b872d74d2d457f50749910802c0676923f352464c5",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 14, Proposition 4.5",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "For all large $d$ there is a nonempty family $A$ of partitions into singletons, edges and squares, each with at most $C n\\rho$ singletons of each parity, and $\\log|A|\\ge a-Kn\\rho\\log d$ for absolute positive $C,K$.",
+          "title": "Large families with few singletons",
+          "value": "This family supplies the lower bound by layering."
+        },
+        "zh": {
+          "statement": "充分大的 $d$ 下存在由单点、边和正方形划分组成的非空族 $A$，每个成员每种奇偶性至多有 $Cn\\rho$ 个单点，且 $\\log|A|\\ge a-Kn\\rho\\log d$，其中 $C,K$ 为绝对正常数。",
+          "title": "单点稀少的大划分族",
+          "value": "将这类划分分层叠放可推出下界。"
+        }
+      }
+    }
+  }
 }
