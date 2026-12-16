@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Singletons are counted separately in each parity class.",
+      "clause": "subcube-16",
+      "conclusion": "The family is large and each member has few singletons.",
+      "definitions": "The members use only singletons, edges and squares.",
+      "dependencies": "Uses finite families and the real logarithm.",
+      "hypotheses": "Only a large dimension is assumed in the target.",
+      "nonvacuity": "Partitions without singletons are allowed as members.",
+      "quantifiers": "Two constants serve all large dimensions.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7185bd1f275a310f40411fd3a340ff1d5c985da5e57e7107aaa7ec4d8a69d87c",
+  "repository": "lean4human/L4H-20261216-083419-7DC5-GKWFewSingletonPartitions",
+  "reviewer_operation": "site-review-JbYdMChP1nuv-FszcPGUXdAAssNAJFEiX3BdGMNUu5I",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The proposition claims a large family of partitions with few singletons. The target asks for two positive constants and for all large dimensions a nonempty family with the printed bound on the singletons of each parity in every member and the printed lower bound on the logarithm of its size.",
+  "source_digest": "b8d94ddf69eaa860240765b872d74d2d457f50749910802c0676923f352464c5",
+  "target_id": "proposition"
+}
